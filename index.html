@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio web</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Project</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <p>student</p>
+                <h1>I'm DOAN VU THANH <br> <span>LONG</span> from VIET NAM</h1>
+                <section id="slogan">
+                    <h1>Future Full Stack Developer in the making</h1>
+                </section>
+            </div>
+        </div>
+    </div>
+    <!-- about -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="image/avt1.png" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-tittle">About Me</h1>
+                    <p>私は常に新しいことにチャレンジする姿勢を大切にしており、今はIT業界で働くことを目指して、
+                        HTML、CSS、JavaScriptなどのプログラミングを勉強しています。学校では国際ビジネスを専攻し、グ
+                        ループ活動やプレゼンテーションを通してコミュニケーション能力を身につけました。
+                        独学にも力を入れており、授業以外の時間でもオンライン教材や書籍を使って、積極的にITスキルを高め
+                        います。
+                        また、以前は人とのコミュニケーションに苦手意識がありましたが、積極的に練習を重ね、自分の失敗
+                        からも学ぶことで改善してきました。現在では、職場での会話やお客様対応など、状況に応じた適切なコ
+                        ミュニケーションができるようになりました。
+                        今年の目標は、基本情報技術者試験(FE)と日本語能力試験N2の両方に合格することです。
+                        今後も知識とスキルを高め、チームの一員として会社に貢献できるよう努力していきたいと考えています。</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab(event,'info')">Information</p>
+                        <p class="tab-links" onclick="opentab(event,'partTimeJob')">Part Time Job</p>
+                        <p class="tab-links" onclick="opentab(event,'education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="info">
+                        <ul>
+                            <li><span>Full Name</span><br> DOAN VU THANH LONG</li>
+                            <li><span>Date Of Birth</span><br>2000/11/03</li>
+                            <li><span>school</span><br>千葉モードビジネス専門学校</li>
+                            <li><span>Department</span><br>International Business</li>
+                            <li><span>Country</span><br>Viet Nam</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="partTimeJob">
+                        <ul>
+                            <li><span>2024 - curent</span><br>都賀店セブンイレブン</li>
+                            <li><span>202３ - 2024</span><br>犬山店セブンイレブン</li>
+                            <li><span>2022-2023</span><br>犬山のスシロー店</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2025</span><br>千葉モードビジネス専⾨学校―在学中</li>
+                            <li><span>2024/4</span><br>千葉モードビジネス専⾨学校―⼊学</li>
+                            <li><span>2024</span><br>名古屋教育学院ー卒業</li>
+                            <li><span>2022</span><br>名古屋教育学院ー⼊学</li>
+                            <li><span>2018</span> <br>THPT HANG HAI-⾼校ー卒業</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ---------------skills--------------- -->
+     <div id="skills">
+        <div class="container">
+            <h1 class="sub-title">My Skills</h1>
+            <div class="skills-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Technical Skills</h2>
+                    <p>Web Development: HTML, CSS, JavaScript; building responsive and interactive websites.</p><br>
+                    <p>Programming: Basic skills in Java.</p><br>
+                    <p>IT Tools: Proficient in GitHub, Word, Excel, PowerPoint.</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <h2>Problem-Solving Skills</h2>
+                    <p>Quick learner, able to apply new knowledge effectively.</p><br>
+                    <p>Debugging and solving programming logic efficiently.</p><br>
+                    <p>Planning and managing time for study and projects effectively.</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-handshake"></i>
+                    <h2>Soft Skills</h2>
+                    <p>Japanese communication (JLPT N3, currently studying for N2).</p><br>
+                    <p>Teamwork and collaboration in projects.</p><br>
+                    <p>Proactive, persistent, and open to challenges.</p>
+                </div>
+            </div>
+        </div>
+     </div>
+     <!-- ----------------------skills--------------- -->
+      <div id="projects">
+        <div class="container">
+            <h1 class="sub-title">My Project</h1>
+            <div class="project-list">
+                <div class="project">
+                    <img src="./image/project01.png" alt="" style="margin-left: 100px;">
+                    <div class="layer">
+                        <h3>Weather App</h3>
+                        <h4>Description</h4>
+                        <p>A web application that allows users to check real-time weather information for any city worldwide.</p>
+                        <h4>Key Features</h4>
+                        <p>Search and display weather by city name.</p>
+                        <p>Detailed information including temperature, humidity, wind speed, and current weather conditions.</p>
+                        <p>User-friendly, responsive interface suitable for both desktop and mobile.</p>
+                        <p>Data updated via OpenWeather API.</p>
+                        <h4>Technologies & Skills Used</h4>
+                        <p>HTML/CSS/JavaScript: for building UI and DOM manipulation.</p>
+                        <p>API Integration: fetching weather data from OpenWeather.</p>
+                        <p>Responsive Design: using Flexbox and Media Queries.</p>
+                        <a href="https://github.com/doanlong-jv/weather_app"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="project">
+                    <img src="./image/project04.png" alt="" style="width: 100%;height: 550px;">
+                    <div class="layer">
+                        <h3>Student Management System</h3>
+                        <h4>Description</h4>
+                        <p>A web-based system for managing student information and academic records efficiently.</p>
+                        <h4>Key Features</h4>
+                        <p>Add, edit, and delete student records</p>
+                        <p>View detailed student information and grades.</p>
+                        <p>Search, filter, and sort students by name or scores.</p>
+                        <p>Intuitive, responsive interface for all devices.</p>
+                        <h4>Technologies & Skills Used</h4>
+                        <p>HTML/CSS/JavaScript: to build UI and handle user interactions.</p>
+                        <p>Local Storage: for storing student data.</p>
+                        <p>DOM Manipulation & Event Handling: for interactive functionality.</p>
+                        <a href="https://github.com/doanlong-jv/students_app" scr><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    <script src="app.js"></script>
+</body>
+</html>
